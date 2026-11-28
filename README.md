@@ -1,6 +1,6 @@
 # Fable II for Steam Deck
 
-**Fable II for Steam Deck** is a native SteamOS and Linux build of Fable 2 Recomp, the static recompilation of Fable II. It runs on Vulkan without Proton and targets 60 fps on the Deck, including in demanding areas such as Bowerstone. It adds selectable Steam Deck button icons, faster and adjustable menus, an in-game settings page, and a live minimap. [Fable 2 Recomp](https://github.com/himdo/Fable-2-Recomp)
+**Fable II for Steam Deck** is a native SteamOS and Linux build of Fable 2 Recomp, the static recompilation of Fable II. It runs on Vulkan without Proton and achieves a locked 60 fps on the Deck, including in demanding areas such as Bowerstone. It adds selectable Steam Deck button icons, faster and adjustable menus, an in-game settings page, and a live minimap. [Fable 2 Recomp](https://github.com/himdo/Fable-2-Recomp)
 
 **[⬇ Download the latest release](https://github.com/darokk/Fable-2-Recomp/releases/latest)** · [Install](#install) · [Playing](#playing) · [Deck Recomp features](#deck-recomp-features) · [Settings](#settings) · [Performance](#performance) · [Releases](#releases) · [Build from source](#building-from-source) · [Credits](#credits)
 
